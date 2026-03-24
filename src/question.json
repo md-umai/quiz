@@ -11,18 +11,13 @@
     },
     {
         "question": "Imam bhai's fav singer?",
-        "options": ["Badshah", "Imran Khan", "Honey sing", "Shubh", "Both imran & Shubh"],
-        "answer": "Both imran & Shubh"
+        "options": ["Badshah", "Imran Khan", "Honey sing"],
+        "answer": "Imran Khan"
     },
     {
         "question": "Quadri Saab’s favorite bike?",
-        "options": ["Chetak", "Royal Enfield", "R15", "splendar", "Ola"],
+        "options": ["Chetak", "Royal Enfield", "R15", "splendar"],
         "answer": "Royal Enfield"
-    },
-    {
-        "question": "Quadri Saab’s best frnd?",
-        "options": ["Yusuf", "Rahman", "Hussain", "Umair"],
-        "answer": "Hussain"
     }
 ]
 
